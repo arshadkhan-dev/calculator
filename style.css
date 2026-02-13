@@ -49,6 +49,7 @@ button{
     background: transparent;
     color: white;
     font-size: 25px;
+    cursor: pointer;
     box-shadow: -8px -8px 15px rgba(255,255,255,0.1);
 }
 
@@ -59,4 +60,13 @@ button{
 
 .operator{
     color: chartreuse;
+}
+
+
+button:hover{
+    font-size: 28px;
+}
+
+.calculator:hover{
+     box-shadow: 0px 0px 20px rgba(113,115,119,0.9);
 }
